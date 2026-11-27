@@ -1,0 +1,15 @@
+{
+ "version": "1.0.0-beta.1",
+ "schemaVersion": 17,
+ "notes": "First MK2 test release: all stages 1-6 (beta, hardware tests pending)",
+ "firmware": {
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.1/firmware.bin",
+  "size": 1311760,
+  "sha256": "a168f1063a14735ff134a98ed4ce0a80b2dc1c2c4f536130309d8ed654c0e894"
+ },
+ "www": {
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.1/www.bin",
+  "size": 2097152,
+  "sha256": "c0890e665fb5b6972901ca114dafd71e5cb0f33a45a5bee22a910461ae2d3fa9"
+ }
+}
