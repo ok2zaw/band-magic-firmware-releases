@@ -1,15 +1,15 @@
 {
- "version": "1.0.0-beta.1",
+ "version": "1.0.0-beta.2",
  "schemaVersion": 17,
- "notes": "First MK2 test release: all stages 1-6 (beta, hardware tests pending)",
+ "notes": "Fixes of the stage 6 review: Modbus read, antenna lock start, relay Test, OTA, login windows, Virtual CAT, CSV",
  "firmware": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.1/firmware.bin",
-  "size": 1311760,
-  "sha256": "a168f1063a14735ff134a98ed4ce0a80b2dc1c2c4f536130309d8ed654c0e894"
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.2/firmware.bin",
+  "size": 1314416,
+  "sha256": "19b98bbf1b710df2dfc8cdb340fcff8b67073c1fedc7a961de0c518dbfaea363"
  },
  "www": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.1/www.bin",
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.2/www.bin",
   "size": 2097152,
-  "sha256": "c0890e665fb5b6972901ca114dafd71e5cb0f33a45a5bee22a910461ae2d3fa9"
+  "sha256": "3e909e68dea714096508c159295a6552491bd8110d98986601b9537eedbcadc7"
  }
 }
