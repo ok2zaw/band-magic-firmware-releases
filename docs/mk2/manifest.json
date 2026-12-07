@@ -1,15 +1,15 @@
 {
- "version": "1.0.0-beta.2",
+ "version": "1.0.0-beta.3",
  "schemaVersion": 17,
- "notes": "Fixes of the stage 6 review: Modbus read, antenna lock start, relay Test, OTA, login windows, Virtual CAT, CSV",
+ "notes": "Shared antennas with OLI relays (safer claim rule, 30 ms), TrxNet name conflict, web Help, window keepalive, review fixes",
  "firmware": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.2/firmware.bin",
-  "size": 1314416,
-  "sha256": "19b98bbf1b710df2dfc8cdb340fcff8b67073c1fedc7a961de0c518dbfaea363"
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.3/firmware.bin",
+  "size": 1322128,
+  "sha256": "61ad0e3ae7fbc154c7a59863a8831dcda96b515e66c23234db435c3322a54a79"
  },
  "www": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.2/www.bin",
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.3/www.bin",
   "size": 2097152,
-  "sha256": "3e909e68dea714096508c159295a6552491bd8110d98986601b9537eedbcadc7"
+  "sha256": "685b7c745c451721442f009a3da221bd3b44a491543bef531e562e65013f5ad6"
  }
 }
