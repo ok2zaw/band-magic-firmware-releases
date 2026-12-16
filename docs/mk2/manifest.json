@@ -1,15 +1,15 @@
 {
- "version": "1.0.0-beta.3",
- "schemaVersion": 17,
- "notes": "Shared antennas with OLI relays (safer claim rule, 30 ms), TrxNet name conflict, web Help, window keepalive, review fixes",
+ "version": "1.0.0-beta.4",
+ "schemaVersion": 18,
+ "notes": "Status cards (red error, blue INH), IP relay table, global IP relays (schema 18: settings reset), TrxNet refusal reasons",
  "firmware": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.3/firmware.bin",
-  "size": 1322128,
-  "sha256": "61ad0e3ae7fbc154c7a59863a8831dcda96b515e66c23234db435c3322a54a79"
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.4/firmware.bin",
+  "size": 1327488,
+  "sha256": "74b06f0d6ea8722b40bea9be6caa0d9af075aca9e357b8bf90de63578d962224"
  },
  "www": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.3/www.bin",
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.4/www.bin",
   "size": 2097152,
-  "sha256": "685b7c745c451721442f009a3da221bd3b44a491543bef531e562e65013f5ad6"
+  "sha256": "ba622ad457baaf76135f442f662276550c2a4a88d2b47729968b719c31747839"
  }
 }
