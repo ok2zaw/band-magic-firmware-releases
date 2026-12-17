@@ -1,15 +1,15 @@
 {
- "version": "1.0.0-beta.4",
+ "version": "1.0.0-beta.5",
  "schemaVersion": 18,
- "notes": "Status cards (red error, blue INH), IP relay table, global IP relays (schema 18: settings reset), TrxNet refusal reasons",
+ "notes": "Review fixes: carried OFF, TrxNet name conflict, X pins, shared ON at RX/TX, Test per pin, OTA check at start, status size",
  "firmware": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.4/firmware.bin",
-  "size": 1327488,
-  "sha256": "74b06f0d6ea8722b40bea9be6caa0d9af075aca9e357b8bf90de63578d962224"
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.5/firmware.bin",
+  "size": 1329664,
+  "sha256": "570c4deefd9b74bb86ef62b711b662941204f208e7eba4270a3e8080cddd83f2"
  },
  "www": {
-  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.4/www.bin",
+  "url": "https://ok2zaw.github.io/band-magic-firmware-releases/mk2/v1.0.0-beta.5/www.bin",
   "size": 2097152,
-  "sha256": "ba622ad457baaf76135f442f662276550c2a4a88d2b47729968b719c31747839"
+  "sha256": "b55fb6f7847077cb4498d3ba8d7f3602b27305b96039515c3a603cf5415cd873"
  }
 }
